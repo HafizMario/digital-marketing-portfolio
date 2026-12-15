@@ -1,108 +1,117 @@
-# Hi, I'm Hafiz Mario 👋
+# Hafiz Mario | Digital Marketing & Content Portfolio
 
-### Digital Marketing | Content Strategy | Social Media Management
+Welcome to my professional portfolio.
 
-I'm a Malaysia-based digital marketing professional with over 4 years of experience in digital marketing, social media management, content creation and brand communication.
+I'm a digital marketing and content professional with 4+ years of experience across social media management, digital content production, paid advertising, SEO-informed content writing and marketing research.
 
-I enjoy combining creativity, strategic thinking and data-driven insights to help businesses strengthen their digital presence, connect with their audiences and achieve their marketing objectives.
+I enjoy combining creativity, audience insights and data-driven thinking to develop content and marketing activities that support brand visibility, audience engagement and business growth.
 
-My background combines formal marketing education with practical experience in digital content production, social media strategy, audience engagement and project management.
-
----
-
-## 💼 Professional Experience
-
-### Digital Producer — The Financial Coconut
-**November 2025 – Present**
-
-- Produce and manage digital content for a financial media platform.
-- Support content development and digital publishing initiatives.
-- Contribute to content planning and production workflows.
-- Collaborate on delivering engaging and informative content.
-
-### Social Media Manager — Anissa Safia Books
-**2024 – 2025 | Digital Contractor**
-
-- Managed Instagram content and digital presence.
-- Developed content strategies for book promotions and brand awareness.
-- Created engaging social media content targeting relevant audiences.
-- Monitored Instagram Insights and analysed audience engagement.
-- Achieved 8.5% follower growth, representing 1,806 additional followers.
-- Increased post interactions by 968% during the recorded reporting period.
-
-### Communication Project Manager — Marcon Dynamic Company
-**December 2020 – 2025**
-
-- Managed corporate communications and project documentation.
-- Coordinated with clients, stakeholders and project teams.
-- Prepared executive project updates and progress reports.
-- Supported project coordination and operational efficiency.
-- Managed communication workflows and documentation processes.
+Based in Malaysia, I'm interested in remote opportunities with international teams across digital marketing, content creation, social media and growth marketing.
 
 ---
 
-## 🎓 Education
+## Featured Projects
 
-**Bachelor of Business Administration (Marketing) with Honours**
+### 1. Social Media Management — Anissa Safia Books
+**Category:** Social Media Management
 
-Universiti Malaysia Sarawak (UNIMAS), Malaysia
+Managed Instagram content and digital presence for a book publishing brand, focusing on audience engagement, promotional content and follower growth.
+
+[View Case Study](social-media-management/anissa-safia-books.md)
+
+### 2. Digital Content Production — The Financial Coconut
+**Category:** Content Creation & Digital Media
+
+Research and produce accessible digital content covering personal finance, business, careers and current affairs for a financial media company.
+
+[View Case Study](digital-content-production/the-financial-coconut.md)
+
+### 3. Meta Ads Campaign Management — Interface Education
+**Category:** Paid Advertising & Lead Generation
+
+Managed Facebook and Instagram advertising campaigns, including campaign setup, audience targeting, budget allocation, creative selection, optimisation and lead generation.
+
+[View Case Study](paid-advertising/interface-education-meta-ads.md)
+
+### 4. SEO-Informed Content Writing & Optimisation
+**Category:** SEO & Content Strategy
+
+Applied SEO principles to headlines, subheadings and captions across financial media and book-related social media content.
+
+[View Case Study](seo-content-strategy/seo-content-optimisation.md)
+
+### 5. Marketing Research & Analytics
+**Category:** Marketing Analytics & Research
+
+Analysed social media insights, audience demographics, engagement, competitor activities, market trends and Meta Ads performance to support marketing improvements.
+
+[View Case Study](marketing-research-analytics/marketing-research-analytics.md)
 
 ---
 
-## 🛠️ Skills & Expertise
+## Core Skills & Expertise
 
-- Digital Marketing Strategy
 - Social Media Management
-- Content Marketing
-- Content Strategy & Development
-- Meta Ads & Paid Social Advertising
-- Search Engine Optimisation (SEO)
-- Copywriting & Content Writing
-- Digital Campaign Planning
-- Audience Research & Engagement
-- Marketing Analytics & Performance Reporting
-- Brand Communication
-- Project Management
+- Digital Content Production
+- Content Strategy & Planning
+- Meta Ads Campaign Management
+- Lead Generation
+- Audience Research & Targeting
+- SEO-Informed Content Writing
+- Competitor & Market Research
+- Social Media Analytics
+- Campaign Performance Monitoring
+- Copywriting & Creative Development
+- Marketing Communications
 
----
+## Tools & Platforms
 
-## 💻 Tools & Platforms
-
-**Creative & Content Production**
-- Canva
-- Adobe Creative Suite
-- Adobe Premiere Pro
-- CapCut
-
-**Social Media & Marketing**
+**Marketing & Analytics**
+- Meta Ads Manager
 - Meta Business Suite
 - Instagram Insights
-- TikTok Analytics
-- Buffer
-- Hootsuite
-- Later
-
-**Analytics & SEO**
 - Google Analytics
-- SEO Research Tools
-- WordPress
 
-**Project Management & Productivity**
+**Content Creation**
+- Canva
+- CapCut
+- Adobe Creative Suite
+- Adobe Premiere Pro
+
+**Research & Productivity**
+- ChatGPT
+- Gemini
+- Perplexity
 - Notion
 - Trello
 - Asana
-- HubSpot CRM
 - Microsoft Office
-- Google Workspace
-
-**AI-Assisted Tools**
-- ChatGPT
-- Canva Magic Studio
-- CapCut AI Tools
 
 ---
 
-## 🎓 Certifications
+## Professional Experience
+
+**The Financial Coconut**  
+Digital Producer | November 2025 – Present
+
+**Anissa Safia Books**  
+Social Media Manager (Digital Contractor) | 2024 – 2025
+
+**Marcon Dynamic Company**  
+Communication Project Management
+
+Additional experience in business development and marketing.
+
+---
+
+## Education
+
+**Bachelor of Business Administration (Marketing) with Honours**  
+Universiti Malaysia Sarawak (UNIMAS)
+
+---
+
+## Certifications
 
 - Digital Marketing Certification — OpenAcademy
 - SEO & Google Marketing Certification — Power Up
@@ -110,32 +119,19 @@ Universiti Malaysia Sarawak (UNIMAS), Malaysia
 
 ---
 
-## 📂 Featured Projects
+## Additional Portfolio
 
-My portfolio showcases projects and practical experience across:
+Explore more of my creative and marketing work:
 
-- Social Media Management & Instagram Growth
-- Content Marketing & Creative Development
-- Digital Marketing Campaigns
-- Marketing Analytics & Performance Reporting
-- Brand Development & Digital Presence Enhancement
+- [Social Media & Content Portfolio](https://hafizuddinmario.my.canva.site/social-media-magic)
+- [Business & Marketing Portfolio](https://hafizuddinmario.my.canva.site/business-elevate)
 
 ---
 
-## 🌍 Languages
+## Let's Connect
 
-- Malay — Native
-- English — Professional Working Proficiency
+I'm open to remote opportunities and collaborations in digital marketing, social media management, content production and marketing operations.
 
----
+**GitHub:** [HafizMario](https://github.com/HafizMario)
 
-## 🌐 Let's Connect
-
-- LinkedIn: [Insert Your LinkedIn URL]
-- Portfolio: [Insert Your Canva Portfolio URL]
-- GitHub: [Insert Your GitHub Profile URL]
-- Location: Malaysia 🇲🇾
-
-I'm always interested in connecting with international teams, creative businesses and professionals working in digital marketing, content creation and technology.
-
-**Let's create something meaningful together!**
+Thank you for visiting my portfolio!
