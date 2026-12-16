@@ -97,8 +97,8 @@ Digital Producer | November 2025 – Present
 **Anissa Safia Books**  
 Social Media Manager (Digital Contractor) | 2024 – 2025
 
-**Marcon Dynamic Company**  
-Communication Project Management
+**Marcon Dynamic Company**
+Communication Project Manager | 2020 - 2025
 
 Additional experience in business development and marketing.
 
