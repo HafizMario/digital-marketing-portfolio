@@ -118,13 +118,13 @@ Universiti Malaysia Sarawak (UNIMAS)
 
 ---
 
-## Additional Portfolio
-
-Explore more of my creative and marketing work:
-
-- [Social Media & Content Portfolio](https://hafizuddinmario.my.canva.site/social-media-magic)
-
 ---
+
+## Contact
+
+- **LinkedIn:** [Mohamad Hafizuddin Mario](https://www.linkedin.com/in/mohamad-hafizuddin-mario-b61249320/)
+- **Social Media & Content Portfolio:** [View Portfolio](https://hafizuddinmario.my.canva.site/social-media-magic)
+- **GitHub:** [Digital Marketing Portfolio](https://github.com/HafizMario/digital-marketing-portfolio)
 
 ## Let's Connect
 
