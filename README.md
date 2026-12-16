@@ -123,7 +123,6 @@ Universiti Malaysia Sarawak (UNIMAS)
 Explore more of my creative and marketing work:
 
 - [Social Media & Content Portfolio](https://hafizuddinmario.my.canva.site/social-media-magic)
-- [Business & Marketing Portfolio](https://hafizuddinmario.my.canva.site/business-elevate)
 
 ---
 
