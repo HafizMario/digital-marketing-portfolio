@@ -120,11 +120,16 @@ Universiti Malaysia Sarawak (UNIMAS)
 
 ---
 
+
+---
+
 ## Contact
 
+- **Email:** [hafizuddinmario@gmail.com](mailto:hafizuddinmario@gmail.com)
 - **LinkedIn:** [Mohamad Hafizuddin Mario](https://www.linkedin.com/in/mohamad-hafizuddin-mario-b61249320/)
 - **Social Media & Content Portfolio:** [View Portfolio](https://hafizuddinmario.my.canva.site/social-media-magic)
 - **GitHub:** [Digital Marketing Portfolio](https://github.com/HafizMario/digital-marketing-portfolio)
+
 
 ## Let's Connect
 
