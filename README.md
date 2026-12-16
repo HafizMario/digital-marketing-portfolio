@@ -98,7 +98,6 @@ Digital Producer | November 2025 – Present
 Social Media Manager (Digital Contractor) | 2024 – 2025
 
 **Marcon Dynamic Company**
-
 Communication Project Manager | 2020 - 2025
 
 Additional experience in business development and marketing.
