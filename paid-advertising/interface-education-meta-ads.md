@@ -94,3 +94,25 @@ The experience also developed my understanding of how paid social advertising ca
 ---
 
 *Project information is presented for professional portfolio purposes. Advertising performance figures are approximate where indicated.*
+
+## Visual Evidence
+
+The following screenshots demonstrate my hands-on experience managing Meta Ads campaigns for Interface Education.
+
+### 1. Campaign Overview
+
+An overview of the advertising campaigns managed across Facebook and Instagram.
+
+![Campaign Overview](campaign-overview.png)
+
+### 2. Campaign Performance
+
+A snapshot of campaign performance and advertising results, including lead generation metrics.
+
+![Campaign Performance](campaign-performance.png)
+
+### 3. Budgeting Performance
+
+A snapshot of advertising expenditure and budget monitoring throughout the campaign period.
+
+![Budgeting Performance](budget-performance.png)
