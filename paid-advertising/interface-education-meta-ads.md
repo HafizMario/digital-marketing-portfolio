@@ -103,16 +103,16 @@ The following screenshots demonstrate my hands-on experience managing Meta Ads c
 
 An overview of the advertising campaigns managed across Facebook and Instagram.
 
-![Campaign Overview](campaign-overview.png)
+![Campaign Overview](campaign-overview.jpeg)
 
 ### 2. Campaign Performance
 
 A snapshot of campaign performance and advertising results, including lead generation metrics.
 
-![Campaign Performance](campaign-performance.png)
+![Campaign Performance](campaign-performance.jpeg)
 
 ### 3. Budgeting Performance
 
 A snapshot of advertising expenditure and budget monitoring throughout the campaign period.
 
-![Budgeting Performance](budget-performance.png)
+![Budgeting Performance](budget-performance.jpeg)
