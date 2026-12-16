@@ -77,6 +77,50 @@ This role has strengthened my experience in:
 
 It has also expanded my understanding of how digital media companies develop content that informs, engages and builds relationships with their audiences.
 
+
+## Visual Evidence
+
+The following samples demonstrate my digital content production, project management, content planning and performance monitoring work at The Financial Coconut. Sensitive internal details have been blurred.
+
+### 1. Published Content
+
+An example of published social media content created for The Financial Coconut.
+
+![Published Content](published-content.jpeg)
+
+### 2. Project Management – Notion AI
+
+A look at my project management workflow using Notion AI to organise content production and tasks.
+
+![Notion Project Management](notion-project-management.jpeg)
+
+### 3. Content Calendar – Meta Business Suite
+
+An example of content planning and scheduling using Meta Business Suite.
+
+![Meta Business Suite Content Calendar](meta-content-calendar.jpeg)
+
+### 4. Analytics & Reporting
+
+**Follower Analytics**
+
+Monitoring follower growth and audience development.
+
+![Follower Analytics](analytics-followers.jpeg)
+
+**Views Analytics**
+
+Reviewing content views and visibility performance.
+
+![Views Analytics](analytics-views.jpeg)
+
+**Interactions Analytics**
+
+Monitoring audience engagement and content interactions.
+
+![Interactions Analytics](analytics-interactions.jpeg)
+
+
 ---
 
 *This case study describes my professional responsibilities and contributions. No unverified performance figures or company-confidential information are disclosed.*
