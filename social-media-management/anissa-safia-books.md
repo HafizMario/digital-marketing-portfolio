@@ -50,3 +50,11 @@ This project strengthened my experience in social media planning, content develo
 ---
 
 *Project information and performance figures are presented for portfolio and professional demonstration purposes.*
+
+## Visual Evidence
+
+The following report highlights Instagram account performance during the relevant reporting period.
+
+### Instagram Performance Report
+
+![Instagram Performance Report](instagram-performance-report.jpeg)
