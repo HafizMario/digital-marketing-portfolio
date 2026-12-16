@@ -62,3 +62,30 @@ My approach focuses on balancing search relevance, readability and audience enga
 ---
 
 *Scope of work: Content-level SEO optimisation. This case study does not represent technical SEO, website optimisation or independently verified search-ranking improvements.*
+
+
+---
+
+## Social Media Copywriting Samples
+
+These examples demonstrate my approach to crafting engaging social media captions, developing brand voice, and creating compelling messaging that connects with audiences.
+
+### 1. Social Media Caption Sample
+
+An example of social media copywriting, focusing on engaging hooks, clear messaging, and audience engagement.
+
+![Social Media Caption Sample](social-media-caption-sample.jpeg)
+
+### 2. Caption Writing Strategy
+
+A breakdown of the copywriting techniques and strategic considerations behind developing effective social media captions.
+
+![Caption Writing Strategy](caption-writing-strategy.jpeg)
+
+### Key Copywriting Skills
+
+- **Crafting Engaging Captions:** Writing attention-grabbing headlines, relevant hashtags, and strong calls to action.
+- **Developing Brand Voice:** Maintaining a consistent tone aligned with brand identity.
+- **Writing Ad Copy:** Creating concise, persuasive messages that communicate product benefits.
+- **Storytelling:** Building emotional connections through authentic brand stories and messaging.
+- **SEO and Hashtag Strategy:** Incorporating relevant keywords and hashtags to improve content discoverability.
