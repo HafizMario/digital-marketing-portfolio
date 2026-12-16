@@ -1,4 +1,5 @@
-# Hafiz Mario | Digital Marketing & Content Portfolio
+![Hafiz Mario - Digital Marketing Portfolio](hafiz-mario-portfolio-banner.png)
+
 
 Welcome to my professional portfolio.
 
