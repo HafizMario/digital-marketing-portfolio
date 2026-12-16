@@ -91,12 +91,12 @@ Analysed social media insights, audience demographics, engagement, competitor ac
 
 ## Professional Experience
 
-**The Financial Coconut**  Digital Producer | November 2025 – Present
+**The Financial Coconut**  | Digital Producer | November 2025 – Present
 
-**Anissa Safia Books**  Social Media Manager (Digital Contractor) | 2024 – 2025
+**Anissa Safia Books**  | Social Media Manager (Digital Contractor) | 2024 – 2025
 
 **Marcon Dynamic Company**
-Communication Project Manager | 2020 - 2025
+| Communication Project Manager | 2020 - 2025
 
 Additional experience in business development and marketing.
 
