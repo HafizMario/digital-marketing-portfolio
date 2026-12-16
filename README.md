@@ -118,14 +118,6 @@ Universiti Malaysia Sarawak (UNIMAS)
 
 ---
 
----
-
-
----
-
-
----
-
 ## Additional Portfolio
 
 Explore more of my creative and marketing work:
